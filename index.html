@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="Письмо для Евки." />
+    <title>Для Евки</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #f8f6f5;
+        background: #050505;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; }
+
+      .page {
+        position: relative;
+        isolation: isolate;
+        min-height: 100svh;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        place-items: center;
+        padding: 48px 20px;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 14% 12%, rgb(91 16 24 / 22%) 0, transparent 28%),
+          radial-gradient(ellipse at 86% 90%, rgb(91 16 24 / 20%) 0, transparent 28%),
+          #050505;
+      }
+
+      .decorations {
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        overflow: hidden;
+        color: #ee303d;
+        pointer-events: none;
+      }
+
+      .decoration {
+        position: absolute;
+        display: block;
+        opacity: .48;
+        line-height: 1;
+      }
+
+      .flower { color: #c8b9bb; }
+      .flower-one { top: 11%; left: 10%; font-size: 46px; transform: rotate(-12deg); }
+      .flower-two { right: 9%; bottom: 12%; font-size: 38px; color: #8d7f82; transform: rotate(14deg); }
+      .flower-three { right: 17%; top: 13%; font-size: 22px; }
+      .heart-one { top: 20%; right: 10%; font-size: 42px; transform: rotate(12deg); }
+      .heart-two { bottom: 17%; left: 12%; font-size: 34px; transform: rotate(-14deg); }
+      .heart-three { bottom: 27%; right: 7%; font-size: 22px; }
+
+      .letter {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 640px);
+        padding: clamp(36px, 8vw, 76px);
+        overflow: hidden;
+        border: 1px solid #fff;
+        border-radius: 22px;
+        color: #211b1d;
+        background: #fff;
+        box-shadow: 0 24px 80px rgb(255 255 255 / 8%);
+      }
+
+      .letter::after {
+        position: absolute;
+        right: 24px;
+        bottom: -55px;
+        color: rgb(220 32 48 / 7%);
+        content: "♥";
+        font-family: Georgia, serif;
+        font-size: 220px;
+        line-height: 1;
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        margin: 0 0 24px;
+        color: #74686a;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: .2em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(48px, 10vw, 82px);
+        font-weight: 400;
+        letter-spacing: -.055em;
+        line-height: 1;
+      }
+
+      .title-heart { color: #e32235; }
+
+      .message {
+        position: relative;
+        z-index: 1;
+        max-width: 520px;
+        margin: 30px 0 0;
+        color: #292426;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(19px, 3vw, 25px);
+        line-height: 1.65;
+      }
+
+      .pictures {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(18px, 5vw, 38px);
+        width: min(100%, 500px);
+      }
+
+      .picture {
+        width: min(42%, 210px);
+        aspect-ratio: 1;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        background: transparent;
+      }
+
+      .picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
+      .picture--pair img { filter: grayscale(1); }
+      .picture--cutout img { filter: drop-shadow(0 10px 18px rgb(255 255 255 / 14%)); }
+
+      .heart {
+        display: block;
+        margin-top: 30px;
+        color: #e32235;
+        font-size: 30px;
+      }
+
+      @media (max-width: 520px) {
+        .letter { padding: 38px 28px; }
+        .letter::after { right: 8px; bottom: -35px; font-size: 150px; }
+        .page { gap: 18px; padding: 28px 18px; }
+        .picture { width: min(43%, 170px); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="decorations" aria-hidden="true">
+        <span class="decoration flower flower-one">✿</span>
+        <span class="decoration flower flower-two">✿</span>
+        <span class="decoration flower flower-three">✽</span>
+        <span class="decoration heart-one">♡</span>
+        <span class="decoration heart-two">♡</span>
+        <span class="decoration heart-three">♡</span>
+      </div>
+      <article class="letter">
+        <h1>Евка <span class="title-heart" aria-label="сердечко">♥</span></h1>
+        <p class="message">Я тебя очень сильно люблю. Прости меня, пожалуйста, любимая моя. Я не хочу, чтобы всё по хуевому шло. Я хочу, чтобы всё было ахуенно.</p>
+        <span class="heart" aria-hidden="true">♥</span>
+      </article>
+      <div class="pictures" aria-label="Милые рисунки котиков">
+        <div class="picture picture--cutout"><img src="assets/sad-cat-cutout.png" alt="Белый персонаж держит красное сердце" /></div>
+        <div class="picture picture--pair"><img src="assets/two-cats.png" alt="Два милых котика рядом" /></div>
+      </div>
+    </main>
+  </body>
+</html>
